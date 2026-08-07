@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Literary Haven — English Literature's Finest</title>
+  <meta name="description" content="Discover the timeless masterworks of English literature. Explore curated collections from Shakespeare, Austen, Dickens, and beyond at The Literary Haven." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="site-header" id="site-header">
+    <div class="header-ornament top-ornament">
+      <svg viewBox="0 0 600 20" preserveAspectRatio="none"><path d="M0,10 Q150,0 300,10 Q450,20 600,10" stroke="#c9a84c" stroke-width="1" fill="none"/></svg>
+    </div>
+    <nav class="navbar" id="navbar">
+      <div class="nav-logo">
+        <span class="logo-emblem">❦</span>
+        <div class="logo-text">
+          <span class="logo-main">The Literary Haven</span>
+          <span class="logo-sub">Est. MDCCCXII</span>
+        </div>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#collections" class="nav-link">Collections</a></li>
+        <li><a href="#featured" class="nav-link">Featured</a></li>
+        <li><a href="#authors" class="nav-link">Authors</a></li>
+        <li><a href="#quote" class="nav-link">Quote of the Day</a></li>
+        <li><a href="#newsletter" class="nav-link">Join the Circle</a></li>
+      </ul>
+      <button class="nav-cta" id="nav-cta-btn">Browse Catalogue</button>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">A Curated Treasury of</p>
+      <h1 class="hero-title">
+        English Literature's<br/>
+        <em class="hero-title-italic">Immortal Works</em>
+      </h1>
+      <div class="hero-divider">
+        <span class="divider-line"></span>
+        <span class="divider-icon">✦</span>
+        <span class="divider-line"></span>
+      </div>
+      <p class="hero-subtitle">
+        From the quill of Shakespeare to the pen of Woolf — discover, explore, and fall in love with the greatest stories ever told in the English tongue.
+      </p>
+      <div class="hero-actions">
+        <a href="#collections" class="btn btn-primary" id="hero-explore-btn">Explore the Collection</a>
+        <a href="#featured" class="btn btn-ghost" id="hero-featured-btn">Featured Titles</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Curated Works</span>
+        </div>
+        <div class="stat-sep">·</div>
+        <div class="stat">
+          <span class="stat-number">12</span>
+          <span class="stat-label">Eras Covered</span>
+        </div>
+        <div class="stat-sep">·</div>
+        <div class="stat">
+          <span class="stat-number">200+</span>
+          <span class="stat-label">Authors</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to discover</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========== COLLECTIONS ========== -->
+  <section class="collections" id="collections">
+    <div class="section-header">
+      <p class="section-eyebrow">Browse by Era</p>
+      <h2 class="section-title">Literary Collections</h2>
+      <div class="title-ornament">
+        <span>— ✦ —</span>
+      </div>
+    </div>
+    <div class="collections-grid">
+      <div class="collection-card" id="collection-renaissance" style="--card-hue: 36deg">
+        <div class="collection-card-glow"></div>
+        <div class="collection-icon">☽</div>
+        <h3 class="collection-name">Renaissance</h3>
+        <p class="collection-era">1485 – 1660</p>
+        <p class="collection-desc">Marlowe, Spenser, Shakespeare — the age of drama, sonnets, and humanist ideals.</p>
+        <span class="collection-count">48 Works</span>
+        <a href="#" class="collection-link" id="link-renaissance">Explore <span>→</span></a>
+      </div>
+      <div class="collection-card" id="collection-restoration" style="--card-hue: 210deg">
+        <div class="collection-card-glow"></div>
+        <div class="collection-icon">♛</div>
+        <h3 class="collection-name">Restoration</h3>
+        <p class="collection-era">1660 – 1785</p>
+        <p class="collection-desc">Dryden, Pope, Swift — satire, wit, and the rise of the novel.</p>
+        <span class="collection-count">62 Works</span>
+        <a href="#" class="collection-link" id="link-restoration">Explore <span>→</span></a>
+      </div>
+      <div class="collection-card" id="collection-romantic" style="--card-hue: 320deg">
+        <div class="collection-card-glow"></div>
+        <div class="collection-icon">❧</div>
+        <h3 class="collection-name">Romantic</h3>
+        <p class="collection-era">1785 – 1830</p>
+        <p class="collection-desc">Keats, Byron, Shelley, Wordsworth — passion, nature, and the sublime.</p>
+        <span class="collection-count">73 Works</span>
+        <a href="#" class="collection-link" id="link-romantic">Explore <span>→</span></a>
+      </div>
+      <div class="collection-card" id="collection-victorian" style="--card-hue: 150deg">
+        <div class="collection-card-glow"></div>
+        <div class="collection-icon">⚜</div>
+        <h3 class="collection-name">Victorian</h3>
+        <p class="collection-era">1830 – 1901</p>
+        <p class="collection-desc">Dickens, Brontë, Eliot, Hardy — social reform through the grandeur of the novel.</p>
+        <span class="collection-count">124 Works</span>
+        <a href="#" class="collection-link" id="link-victorian">Explore <span>→</span></a>
+      </div>
+      <div class="collection-card" id="collection-modern" style="--card-hue: 270deg">
+        <div class="collection-card-glow"></div>
+        <div class="collection-icon">✶</div>
+        <h3 class="collection-name">Modernist</h3>
+        <p class="collection-era">1901 – 1945</p>
+        <p class="collection-desc">Woolf, Joyce, Eliot, Lawrence — stream of consciousness and the fracture of form.</p>
+        <span class="collection-count">89 Works</span>
+        <a href="#" class="collection-link" id="link-modernist">Explore <span>→</span></a>
+      </div>
+      <div class="collection-card" id="collection-postmodern" style="--card-hue: 15deg">
+        <div class="collection-card-glow"></div>
+        <div class="collection-icon">◈</div>
+        <h3 class="collection-name">Post-Modern</h3>
+        <p class="collection-era">1945 – Present</p>
+        <p class="collection-desc">Amis, McEwan, Ishiguro — self-reference, irony, and the search for meaning.</p>
+        <span class="collection-count">104 Works</span>
+        <a href="#" class="collection-link" id="link-postmodern">Explore <span>→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED BOOKS ========== -->
+  <section class="featured" id="featured">
+    <div class="featured-inner">
+      <div class="section-header">
+        <p class="section-eyebrow">Editor's Selection</p>
+        <h2 class="section-title">Featured Titles</h2>
+        <div class="title-ornament"><span>— ✦ —</span></div>
+      </div>
+
+      <div class="books-filter" id="books-filter">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+        <button class="filter-btn" data-filter="novel" id="filter-novel">Novels</button>
+        <button class="filter-btn" data-filter="poetry" id="filter-poetry">Poetry</button>
+        <button class="filter-btn" data-filter="drama" id="filter-drama">Drama</button>
+      </div>
+
+      <div class="books-grid" id="books-grid">
+        <!-- Book 1 -->
+        <article class="book-card" data-genre="novel" id="book-pride">
+          <div class="book-card-inner">
+            <div class="book-cover-wrap">
+              <img src="images/book_pride_prejudice.png" alt="Pride and Prejudice cover" class="book-cover" />
+              <div class="book-overlay">
+                <a href="#" class="btn-read" id="read-pride">Read Synopsis</a>
+              </div>
+              <div class="book-badge">Novel</div>
+            </div>
+            <div class="book-info">
+              <p class="book-author">Jane Austen</p>
+              <h3 class="book-title">Pride &amp; Prejudice</h3>
+              <p class="book-year">1813</p>
+              <p class="book-excerpt">"It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife."</p>
+              <div class="book-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(4,821 reviews)</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Book 2 -->
+        <article class="book-card" data-genre="novel" id="book-great-exp">
+          <div class="book-card-inner">
+            <div class="book-cover-wrap">
+              <img src="images/book_great_expectations.png" alt="Great Expectations cover" class="book-cover" />
+              <div class="book-overlay">
+                <a href="#" class="btn-read" id="read-great-exp">Read Synopsis</a>
+              </div>
+              <div class="book-badge">Novel</div>
+            </div>
+            <div class="book-info">
+              <p class="book-author">Charles Dickens</p>
+              <h3 class="book-title">Great Expectations</h3>
+              <p class="book-year">1861</p>
+              <p class="book-excerpt">"I took her hand in mine, and we went out of the ruined place; and, as the morning mists had risen long ago..."</p>
+              <div class="book-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(3,540 reviews)</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Book 3 -->
+        <article class="book-card" data-genre="novel" id="book-wuthering">
+          <div class="book-card-inner">
+            <div class="book-cover-wrap">
+              <img src="images/book_wuthering_heights.png" alt="Wuthering Heights cover" class="book-cover" />
+              <div class="book-overlay">
+                <a href="#" class="btn-read" id="read-wuthering">Read Synopsis</a>
+              </div>
+              <div class="book-badge">Novel</div>
+            </div>
+            <div class="book-info">
+              <p class="book-author">Emily Brontë</p>
+              <h3 class="book-title">Wuthering Heights</h3>
+              <p class="book-year">1847</p>
+              <p class="book-excerpt">"Whatever our souls are made of, his and mine are the same; and Linton's is as different as a moonbeam from lightning."</p>
+              <div class="book-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-count">(2,987 reviews)</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Book 4 -->
+        <article class="book-card" data-genre="novel" id="book-jane-eyre">
+          <div class="book-card-inner">
+            <div class="book-cover-wrap">
+              <img src="images/book_jane_eyre.png" alt="Jane Eyre cover" class="book-cover" />
+              <div class="book-overlay">
+                <a href="#" class="btn-read" id="read-jane-eyre">Read Synopsis</a>
+              </div>
+              <div class="book-badge">Novel</div>
+            </div>
+            <div class="book-info">
+              <p class="book-author">Charlotte Brontë</p>
+              <h3 class="book-title">Jane Eyre</h3>
+              <p class="book-year">1847</p>
+              <p class="book-excerpt">"I am no bird; and no net ensnares me: I am a free human being with an independent will."</p>
+              <div class="book-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(4,102 reviews)</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Book 5 -->
+        <article class="book-card" data-genre="drama" id="book-hamlet">
+          <div class="book-card-inner">
+            <div class="book-cover-wrap">
+              <img src="images/book_hamlet.png" alt="Hamlet cover" class="book-cover" />
+              <div class="book-overlay">
+                <a href="#" class="btn-read" id="read-hamlet">Read Synopsis</a>
+              </div>
+              <div class="book-badge">Drama</div>
+            </div>
+            <div class="book-info">
+              <p class="book-author">William Shakespeare</p>
+              <h3 class="book-title">Hamlet</h3>
+              <p class="book-year">1601</p>
+              <p class="book-excerpt">"To be, or not to be, that is the question: Whether 'tis nobler in the mind to suffer the slings and arrows..."</p>
+              <div class="book-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(6,233 reviews)</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Book 6 - Frankenstein (using placeholder) -->
+        <article class="book-card" data-genre="novel" id="book-frankenstein">
+          <div class="book-card-inner">
+            <div class="book-cover-wrap">
+              <div class="book-cover-placeholder" style="background: linear-gradient(135deg, #1a2842 0%, #0d1b2e 50%, #1f3352 100%);">
+                <div class="placeholder-ornament">⚡</div>
+                <p class="placeholder-title">Frankenstein</p>
+              </div>
+              <div class="book-overlay">
+                <a href="#" class="btn-read" id="read-frankenstein">Read Synopsis</a>
+              </div>
+              <div class="book-badge">Novel</div>
+            </div>
+            <div class="book-info">
+              <p class="book-author">Mary Shelley</p>
+              <h3 class="book-title">Frankenstein</h3>
+              <p class="book-year">1818</p>
+              <p class="book-excerpt">"Beware; for I am fearless, and therefore powerful. I will watch with the wiliness of a snake, that I may sting with its venom."</p>
+              <div class="book-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-count">(3,876 reviews)</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== QUOTE OF THE DAY ========== -->
+  <section class="quote-section" id="quote">
+    <div class="quote-bg"></div>
+    <div class="quote-content">
+      <div class="quote-mark open">"</div>
+      <blockquote class="daily-quote" id="daily-quote">
+        <!-- Populated by JS -->
+      </blockquote>
+      <div class="quote-mark close">"</div>
+      <cite class="quote-author" id="quote-author"></cite>
+      <div class="quote-source" id="quote-source"></div>
+      <button class="btn btn-ghost btn-sm" id="next-quote-btn">Next Quote ✦</button>
+    </div>
+  </section>
+
+  <!-- ========== AUTHORS ========== -->
+  <section class="authors-section" id="authors">
+    <div class="section-header">
+      <p class="section-eyebrow">The Great Minds</p>
+      <h2 class="section-title">Celebrated Authors</h2>
+      <div class="title-ornament"><span>— ✦ —</span></div>
+    </div>
+    <div class="authors-timeline">
+      <div class="timeline-line"></div>
+
+      <div class="author-node left" id="author-shakespeare">
+        <div class="author-card">
+          <div class="author-portrait">⚜</div>
+          <div class="author-info">
+            <h3 class="author-name">William Shakespeare</h3>
+            <p class="author-dates">1564 – 1616</p>
+            <p class="author-genre">Dramatist & Poet</p>
+            <p class="author-bio">The Bard of Avon, whose plays and sonnets have defined the English language and dramatic literature for four centuries.</p>
+            <a href="#" class="author-link" id="link-shakespeare">View works →</a>
+          </div>
+        </div>
+        <div class="timeline-dot"></div>
+      </div>
+
+      <div class="author-node right" id="author-austen">
+        <div class="timeline-dot"></div>
+        <div class="author-card">
+          <div class="author-portrait">❧</div>
+          <div class="author-info">
+            <h3 class="author-name">Jane Austen</h3>
+            <p class="author-dates">1775 – 1817</p>
+            <p class="author-genre">Novelist</p>
+            <p class="author-bio">Master of the novel of manners, Austen's incisive wit and profound insight into the human condition remain unparalleled.</p>
+            <a href="#" class="author-link" id="link-austen">View works →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="author-node left" id="author-dickens">
+        <div class="author-card">
+          <div class="author-portrait">✦</div>
+          <div class="author-info">
+            <h3 class="author-name">Charles Dickens</h3>
+            <p class="author-dates">1812 – 1870</p>
+            <p class="author-genre">Novelist & Social Critic</p>
+            <p class="author-bio">The champion of the Victorian poor, Dickens painted society's injustices with unforgettable characters and vivid prose.</p>
+            <a href="#" class="author-link" id="link-dickens">View works →</a>
+          </div>
+        </div>
+        <div class="timeline-dot"></div>
+      </div>
+
+      <div class="author-node right" id="author-woolf">
+        <div class="timeline-dot"></div>
+        <div class="author-card">
+          <div class="author-portrait">◈</div>
+          <div class="author-info">
+            <h3 class="author-name">Virginia Woolf</h3>
+            <p class="author-dates">1882 – 1941</p>
+            <p class="author-genre">Novelist & Essayist</p>
+            <p class="author-bio">A pioneer of stream-of-consciousness, Woolf's lyrical prose transformed the possibilities of the novel and literature at large.</p>
+            <a href="#" class="author-link" id="link-woolf">View works →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="newsletter" id="newsletter">
+    <div class="newsletter-inner">
+      <div class="newsletter-text">
+        <p class="section-eyebrow">Join our Community</p>
+        <h2 class="newsletter-title">The Literary Circle</h2>
+        <p class="newsletter-desc">Receive monthly dispatches of curated recommendations, author profiles, rare essays, and the literary events that matter — delivered to your inbox with the care of a first edition.</p>
+        <ul class="newsletter-perks">
+          <li>✦ Monthly curated reading list</li>
+          <li>✦ Exclusive author interviews</li>
+          <li>✦ Early access to new collections</li>
+          <li>✦ Rare manuscript spotlights</li>
+        </ul>
+      </div>
+      <div class="newsletter-form-wrap">
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <div class="form-group">
+            <label for="nl-name">Your Name</label>
+            <input type="text" id="nl-name" name="name" placeholder="e.g. Elizabeth Bennet" autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="nl-email">Email Address</label>
+            <input type="email" id="nl-email" name="email" placeholder="your@email.com" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="nl-era">Favourite Era</label>
+            <select id="nl-era" name="era">
+              <option value="">Select an era</option>
+              <option value="renaissance">Renaissance</option>
+              <option value="restoration">Restoration</option>
+              <option value="romantic">Romantic</option>
+              <option value="victorian">Victorian</option>
+              <option value="modernist">Modernist</option>
+              <option value="postmodern">Post-Modern</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-wide" id="nl-submit-btn">Join the Circle</button>
+          <p class="form-note">No spam, ever. Unsubscribe with a single word.</p>
+        </form>
+        <div class="newsletter-success" id="newsletter-success" hidden>
+          <div class="success-icon">✦</div>
+          <h3>Welcome to the Circle</h3>
+          <p>Your first dispatch arrives with the next moonrise. Thank you for joining.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-emblem large">❦</span>
+        <span class="logo-main large">The Literary Haven</span>
+        <p class="footer-tagline">Where every page is a world, and every word an heirloom.</p>
+      </div>
+      <div class="footer-nav-group">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#featured">Featured Titles</a></li>
+          <li><a href="#authors">Authors</a></li>
+          <li><a href="#quote">Quote of the Day</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav-group">
+        <h4>Genres</h4>
+        <ul>
+          <li><a href="#">Fiction</a></li>
+          <li><a href="#">Poetry</a></li>
+          <li><a href="#">Drama & Theatre</a></li>
+          <li><a href="#">Essays & Prose</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav-group">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">Editorial Team</a></li>
+          <li><a href="#">Press & Media</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-ornament">— ✦ —</div>
+      <p class="footer-copy">© MMXXVI The Literary Haven. All Rights Reserved.</p>
+      <p class="footer-legal"><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
